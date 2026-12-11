@@ -1,6 +1,6 @@
 module github.com/CodeClarityCE/plugin-sca-license
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/CodeClarityCE/plugin-sbom-javascript v0.0.38-alpha
